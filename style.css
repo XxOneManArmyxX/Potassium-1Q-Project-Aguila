@@ -1,0 +1,221 @@
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.header{
+    background-color: rgb(7, 25, 50);
+    padding: 10px;
+    display: flex
+}
+.header img {
+    position: absolute;
+    left: 300px;
+    width: 75px;
+    height: 75px;
+    gap: 100px;
+    
+}
+.title{
+    background-color: rgb(7, 25, 50);
+    padding: 10px;
+    display: flex;
+}
+.title h1{
+     display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 50px;
+    font-size: 50px;
+    font-family: 'Montserrat', sans-serif;
+    white-space: nowrap; 
+    color: aliceblue;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 50px;
+    font-size: 60px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.text-holder {
+  position: relative;
+  width: 100%;        
+  max-width: 2350px;
+  height: 950px;
+  margin: 0 auto;
+
+}
+.text-holder {
+  position: relative;
+  width: 100%;        
+  max-width: 2350px;
+  margin: 0 auto;
+}
+
+.content img {
+  width: 100%;        
+  height: 950px;       
+  margin: 0;
+  padding: 0;
+}
+.content1 img{
+  width: 100%;        
+  height: 800px;       
+  display: block;
+  margin: 0;
+  padding: 0;
+
+}
+
+.text h1 {
+    position: absolute;
+    top: 175px;      
+    left: 600px;
+    transform: translate(-50%, -50%);
+    color: white;
+    width: 500px;
+    line-height: 1.5;
+    font-size: 100px;
+    font-family: sans-serif;
+    padding: 30px;
+    border-radius: 10px;
+    white-space: nowrap;  
+
+
+
+}
+.text h2 {
+    position: absolute;
+    top: 275px;      
+    left: 1000px;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: justify;
+    padding: 20px;
+    border-radius: 10px;
+    white-space: nowrap;  
+}
+
+.text h3 {
+  position: absolute;
+    top: 300px;           
+    left: 300px;           
+    color: white;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: justify;   
+    width: 500px;          
+    padding: 30px;
+    border-radius: 10px;
+     
+}
+
+.paragraph{
+    display: block;
+    padding: 20px;
+    margin:0;
+    text-align: center;
+}
+
+.paragraph h1 {
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin-left: 50px;
+    margin-bottom: 10px;
+}
+.paragraph p{
+    
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 50px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.About{
+     position: absolute;
+    top: 200px;           
+    left: 300px;
+    background-color: rgba(12, 38, 75, 0.897)f;
+    padding: 10px;
+    display: flex;
+     display: block;
+     justify-content: space-between;
+     color: aliceblue;
+}
+.About h1{
+    
+    display: flex;
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin-left: 50px;
+    margin-bottom: 10px;
+    white-space: nowrap;  
+
+}
+.About p{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 50px;
+    line-height: 1.6;
+    text-align: justify;
+
+}
+.Schedule {
+  background: rgba(12, 38, 75, 0.897);
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  text-align: right;
+}
+
+.Schedule table {
+   width: auto; 
+  border-collapse: collapse;
+  text-align: left;
+  display: inline-block;
+}
+
+.Schedule th, .Schedule td {
+  border: 1px solid white;
+  padding: 8px;
+  text-align: center;
+}
+
+.Schedule th {
+  background: rgb(7, 25, 50);
+}
+
+
+
+.footer {
+    background-color: rgb(7, 25, 50);
+    display: flex;
+    padding: 20px;
+    margin:0;
+}
+.contact {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    margin-left: 50px;
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.contact a {
+    color: white;
+}
